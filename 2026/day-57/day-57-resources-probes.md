@@ -60,9 +60,6 @@ A liveness probe detects stuck containers. If it fails, Kubernetes restarts the 
 **Verify:** How many times has the container restarted?
 - 4 times container restarted
 
-
-![image](images/task4event.png)
-
 ![image](images/task4.png)
 
 ---
@@ -82,8 +79,6 @@ A readiness probe controls traffic. Failure removes the Pod from Service endpoin
 
 ![image](images/task5.png)
 
-![image](images/task5event.png)
-
 ---
 
 ### Task 6: Startup Probe
@@ -98,14 +93,7 @@ A startup probe gives slow-starting containers extra time. While it runs, livene
 - If `failureThreshold` is set to `2`,the startup probe allows only 10 seconds (2 × 5s) for the container to start.
 - Since the container takes 20 seconds to start, the startupProbe will fail before the app is ready,causing Kubernetes to restart the container repeatedly.
 
-![image](images/test3.png)
-
----
-
-![image](images/test6.1.png)
-
-![image](images/task6.2.png)
-
+![image](images/test6.png)
 
 `0/1 READY`: app still starting (startupProbe running)
 
