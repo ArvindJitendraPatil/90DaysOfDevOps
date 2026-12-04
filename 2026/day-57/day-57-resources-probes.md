@@ -93,7 +93,7 @@ A startup probe gives slow-starting containers extra time. While it runs, livene
 - If `failureThreshold` is set to `2`,the startup probe allows only 10 seconds (2 × 5s) for the container to start.
 - Since the container takes 20 seconds to start, the startupProbe will fail before the app is ready,causing Kubernetes to restart the container repeatedly.
 
-![image](images/test6.png)
+![image](images/task6.png)
 
 `0/1 READY`: app still starting (startupProbe running)
 
